@@ -1,0 +1,1 @@
+Zero-dependency TypeScript tool that reads MIDI release changelog counts from a SQLite DB path and draws a compact ASCII bar chart.
